@@ -98,7 +98,7 @@ export function Hero() {
                 </Button>
                 <Button
                   component="a"
-                  href="/resume.docx"
+                  href="/chris_omahen_resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   variant="default"
